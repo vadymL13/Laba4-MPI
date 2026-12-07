@@ -18,8 +18,8 @@ int main(int argc, char** argv) {
     int n = 0;
     if (rank == 0) {
         while (true) {
-            cout << "Введіть N (1000..1000000): ";
-            if (cin >> n && n >= 1000 && n <= 1000000) break;
+            cout << "Введіть N (100..1000000): ";
+            if (cin >> n && n >= 100 && n <= 1000000) break;
             cin.clear();
             cin.ignore(10000, '\n');
         }
